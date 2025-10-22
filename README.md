@@ -1,3 +1,4 @@
+Project url = https://roadmap.sh/projects/task-tracker
 # Task Tracker CLI
 
 A powerful command-line interface for managing your tasks, built with Python, FastAPI, and PostgreSQL. This application allows you to track what you need to do, what you have done, and what you are currently working on.
